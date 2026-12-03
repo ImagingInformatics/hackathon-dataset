@@ -1,41 +1,6 @@
 {
   "resourceType": "ImagingStudy",
   "id": "a330740045455447",
-  "contained": [
-    {
-      "resourceType": "Patient",
-      "id": "patient.contained.inline",
-      "text": {
-        "status": "generated",
-        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><div class=\"hapiHeaderText\">jean <b>SIIM </b></div><table class=\"hapiPropertyTable\"><tbody><tr><td>Identifier</td><td>radiotherapy-001</td></tr><tr><td>Date of birth</td><td><span>25 August 1950</span></td></tr></tbody></table></div>"
-      },
-      "identifier": [
-        {
-          "use": "usual",
-          "type": {
-            "coding": [
-              {
-                "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
-                "code": "MR"
-              }
-            ]
-          },
-          "value": "radiotherapy-001"
-        }
-      ],
-      "active": true,
-      "name": [
-        {
-          "family": "siim",
-          "given": [
-            "jean"
-          ]
-        }
-      ],
-      "gender": "male",
-      "birthDate": "1950-08-25"
-    }
-  ],
   "identifier": [
     {
       "use": "usual",
@@ -78,7 +43,7 @@
     }
   ],
   "subject": {
-    "reference": "#patient.contained.inline"
+    "reference": "Patient/siimjean"
   },
   "started": "2019-08-25T16:17:56Z",
   "endpoint": [

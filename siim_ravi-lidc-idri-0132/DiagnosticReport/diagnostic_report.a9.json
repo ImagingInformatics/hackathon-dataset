@@ -29,6 +29,11 @@
   "subject": {
     "reference": "Patient/siimravi"
   },
+  "study": [
+    {
+      "reference": "ImagingStudy/a9"
+    }
+  ],
   "effectiveDateTime": "2017-05-15",
   "issued": "2017-05-15T16:29:50+00:00",
   "performer": [

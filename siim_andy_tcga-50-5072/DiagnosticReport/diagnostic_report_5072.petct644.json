@@ -35,6 +35,11 @@
   "subject": {
     "reference": "Patient/siimandy"
   },
+  "study": [
+    {
+      "reference": "ImagingStudy/a372611551565644"
+    }
+  ],
   "effectiveDateTime": "2000-02-11",
   "issued": "2000-02-11T18:23:00+10:00",
   "performer": [

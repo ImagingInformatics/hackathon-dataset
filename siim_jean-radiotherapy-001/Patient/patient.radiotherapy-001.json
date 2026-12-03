@@ -16,6 +16,23 @@
       "assigner": {
         "display": "TCIA"
       }
+    },
+    {
+      "use": "secondary",
+      "type": {
+        "coding": [
+          {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "MR"
+          }
+        ],
+        "text": "DICOM PatientID"
+      },
+      "system": "urn:dicom:patient-id",
+      "value": "Radiotherapy-001",
+      "assigner": {
+        "display": "TCIA"
+      }
     }
   ],
   "active": true,
