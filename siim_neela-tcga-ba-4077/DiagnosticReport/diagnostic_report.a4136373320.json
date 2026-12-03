@@ -29,6 +29,11 @@
   "subject": {
     "reference": "Patient/siimneela"
   },
+  "imagingStudy": [
+    {
+      "reference": "ImagingStudy/a4136373320"
+    }
+  ],
   "effectiveDateTime": "2021-09-14",
   "issued": "2021-09-14T17:54:46+00:00",
   "performer": [

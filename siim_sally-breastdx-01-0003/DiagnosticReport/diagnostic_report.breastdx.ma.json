@@ -40,6 +40,11 @@
   "subject": {
     "reference": "Patient/siimsally"
   },
+  "imagingStudy": [
+    {
+      "reference": "ImagingStudy/a889127246021897"
+    }
+  ],
   "effectiveDateTime": "2008-05-24",
   "issued": "2008-05-24T09:23:00+10:00",
   "performer": [

@@ -35,6 +35,11 @@
   "subject": {
     "reference": "Patient/siimjoe"
   },
+  "imagingStudy": [
+    {
+      "reference": "ImagingStudy/a654061970756517"
+    }
+  ],
   "effectiveDateTime": "1986-05-31",
   "issued": "1986-05-31T14:30:00+10:00",
   "performer": [

@@ -1,6 +1,6 @@
 {
   "resourceType": "DiagnosticReport",
-  "id": "a819497684894126",
+  "id": "a819497684894125",
   "text": {
     "status": "generated",
     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">ok</div>"
@@ -9,7 +9,7 @@
     {
       "use": "usual",
       "system": "http://www.siim.org/",
-      "value": "a819497684894126"
+      "value": "a819497684894125"
     }
   ],
   "status": "final",
@@ -35,6 +35,11 @@
   "subject": {
     "reference": "Patient/siimjoe"
   },
+  "imagingStudy": [
+    {
+      "reference": "ImagingStudy/a819497684894125"
+    }
+  ],
   "effectiveDateTime": "1986-04-22",
   "issued": "1986-04-22T09:23:00+10:00",
   "performer": [
