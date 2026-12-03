@@ -29,6 +29,11 @@
   "subject": {
     "reference": "Patient/siimneela"
   },
+  "imagingStudy": [
+    {
+      "reference": "ImagingStudy/a7516395503667576"
+    }
+  ],
   "effectiveDateTime": "1996-03-17",
   "issued": "1996-03-17T17:21:23+00:00",
   "performer": [
