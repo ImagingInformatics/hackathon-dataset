@@ -29,6 +29,11 @@
   "subject": {
     "reference": "Patient/siimjessica"
   },
+  "study": [
+    {
+      "reference": "ImagingStudy/a1000051"
+    }
+  ],
   "effectiveDateTime": "2019-03-21",
   "issued": "2019-03-21T14:37:15+00:00",
   "performer": [

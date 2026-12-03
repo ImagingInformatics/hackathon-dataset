@@ -29,6 +29,11 @@
   "subject": {
     "reference": "Patient/siimravi"
   },
+  "study": [
+    {
+      "reference": "ImagingStudy/a2287140355989137"
+    }
+  ],
   "effectiveDateTime": "2000-01-01",
   "issued": "2000-01-01T18:22:45+00:00",
   "performer": [

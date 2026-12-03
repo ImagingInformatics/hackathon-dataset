@@ -10,6 +10,11 @@
   "subject": {
     "reference": "Patient/siimthierry"
   },
+  "study": [
+    {
+      "reference": "ImagingStudy/D18-3001"
+    }
+  ],
   "performer": {
     "reference": "Organization/siim",
     "display": "Society of Imaging Informatics in Medicine"
